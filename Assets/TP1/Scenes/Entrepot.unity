@@ -2855,6 +2855,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LocalNetworkStarter
   autoStartHostInEditor: 1
+  serverIpAddress: 127.0.0.1
+  port: 7777
 --- !u!1 &185264066
 GameObject:
   m_ObjectHideFlags: 0
@@ -4383,6 +4385,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LocalNetworkStarter
   autoStartHostInEditor: 1
+  serverIpAddress: 127.0.0.1
+  port: 7777
 --- !u!1001 &248504244
 PrefabInstance:
   m_ObjectHideFlags: 0
