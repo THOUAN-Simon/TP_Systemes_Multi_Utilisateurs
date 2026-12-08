@@ -352,10 +352,21 @@ namespace XRMultiplayer
             }
 
             RelinquishOwnershipAfterTime();
-            NetworkObject.ChangeOwnership(NetworkManager.Singleton.LocalClientId);
+
+            if (IsServer)
+                NetworkObject.ChangeOwnership(NetworkManager.Singleton.LocalClientId);
+            else
+                RequestOwnershipServerRpc(NetworkManager.Singleton.LocalClientId);
+
             if (checkOwnershipRoutine != null) StopCoroutine(checkOwnershipRoutine);
             checkOwnershipRoutine = CheckOwnershipRoutine();
             StartCoroutine(checkOwnershipRoutine);
+        }
+
+        [Rpc(SendTo.Server)]
+        private void RequestOwnershipServerRpc(ulong clientId)
+        {
+            NetworkObject.ChangeOwnership(clientId);
         }
 
         /// <summary>

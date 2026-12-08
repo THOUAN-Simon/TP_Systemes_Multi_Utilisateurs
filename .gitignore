@@ -4,6 +4,7 @@ Logs/
 Obj/
 Builds/
 UserSettings/
+BuildEntrepot/
 .vs/
 *.csproj
 *.sln

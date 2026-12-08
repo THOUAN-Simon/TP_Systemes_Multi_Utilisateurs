@@ -473,7 +473,7 @@ MonoBehaviour:
     type: 3}
   m_PrefabInstance: {fileID: 4607428429233221380}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
+  m_GameObject: {fileID: 4607428429233221381}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 83e4e6cca11330d4088d729ab4fc9d9f, type: 3}
@@ -2803,7 +2803,8 @@ MonoBehaviour:
     NetworkTransport: {fileID: 183446173}
     PlayerPrefab: {fileID: 0}
     Prefabs:
-      NetworkPrefabsLists: []
+      NetworkPrefabsLists:
+      - {fileID: 11400000, guid: 6c60a99443b4620408aba5114a160bc3, type: 2}
     TickRate: 30
     ClientConnectionBufferTimeout: 10
     ConnectionApproval: 0
@@ -2826,7 +2827,7 @@ MonoBehaviour:
     NetworkProfilingMetrics: 1
     OldPrefabList: []
   RunInBackground: 1
-  LogLevel: 1
+  LogLevel: 0
 --- !u!4 &183446175
 Transform:
   m_ObjectHideFlags: 0
@@ -2854,9 +2855,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 58f3f9125d1e35e498b8f0a0cb25aec8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LocalNetworkStarter
-  autoStartHostInEditor: 1
-  serverIpAddress: 127.0.0.1
+  editorStartupMode: 2
+  serverIpAddress: 192.168.164.34
   port: 7777
+  xrRigToDisableOnServer: {fileID: 4607428429233221381}
 --- !u!1 &185264066
 GameObject:
   m_ObjectHideFlags: 0
@@ -4384,9 +4386,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 58f3f9125d1e35e498b8f0a0cb25aec8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LocalNetworkStarter
-  autoStartHostInEditor: 1
+  editorStartupMode: 1
   serverIpAddress: 127.0.0.1
   port: 7777
+  xrRigToDisableOnServer: {fileID: 0}
 --- !u!1001 &248504244
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -35379,6 +35382,12 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 77ac6b10722bcca4a8baf70e44d89e78, type: 3}
+--- !u!1 &4607428429233221381 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 7174019212652907435, guid: 77ac6b10722bcca4a8baf70e44d89e78,
+    type: 3}
+  m_PrefabInstance: {fileID: 4607428429233221380}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
