@@ -88,4 +88,22 @@ public class LocalNetworkStarter : MonoBehaviour
         }
         GUILayout.EndArea();
     }
+
+    private void OnApplicationQuit()
+    {
+        ShutdownSafely();
+    }
+
+    private void OnDestroy()
+    {
+        ShutdownSafely();
+    }
+
+    private void ShutdownSafely()
+    {
+        if (NetworkManager.Singleton != null && NetworkManager.Singleton.IsListening)
+        {
+            NetworkManager.Singleton.Shutdown();
+        }
+    }
 }
